@@ -10,7 +10,7 @@ sudo apt-get dist-upgrade
 ```
 
 ### 2 Instalando o Phalcon PHP
-```shell
+```SHELL
 curl -s "https://packagecloud.io/install/repositories/phalcon/stable/script.deb.sh" | sudo bash
 sudo apt-get install php7.0-phalcon
 
