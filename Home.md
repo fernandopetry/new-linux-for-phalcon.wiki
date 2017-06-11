@@ -28,3 +28,13 @@ sudo apt update
 sudo apt install php7.0-phalcon -y
 sudo service apache2 restart
 ```
+
+### 2.1 Instalando agora as ferramentas do Phalcon para desenvolvedores
+
+```JS
+{
+    "require": {
+        "phalcon/devtools": "dev-master"
+    }
+}
+```
