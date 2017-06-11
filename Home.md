@@ -31,10 +31,25 @@ sudo service apache2 restart
 
 ### 2.1 Instalando agora as ferramentas do Phalcon para desenvolvedores
 
+Criar um arquivo chamado composer.json de preferencia na pasta do usuario, contendo o código abaixo.
+
 ```JS
 {
     "require": {
         "phalcon/devtools": "dev-master"
     }
 }
+```
+
+Depois executar o composer para instalar o Phalcon Dev Tools
+
+```SHELL
+# Instalar o pacote
+composer install
+
+# Criar um link simbolico para acessar globalmente
+ln -s ~/vendor/bin/phalcon.php /usr/bin/phalcon
+
+# Dar permissão para que o link seja executado
+chmod ugo+x /usr/bin/phalcon
 ```
