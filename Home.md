@@ -53,3 +53,7 @@ ln -s ~/vendor/bin/phalcon.php /usr/bin/phalcon
 # Dar permissão para que o link seja executado
 chmod ugo+x /usr/bin/phalcon
 ```
+
+### Instalando o PhpStorm EAP
+- Download: https://confluence.jetbrains.com/display/PhpStorm/PhpStorm+Early+Access+Program
+- Manual de Instalação: http://www.edivaldobrito.com.br/ide-phpstorm-no-linux/
